@@ -1,0 +1,11 @@
+Handle,Title,Body (HTML),Vendor,Product Category,Type,Tags,Published,Option1 Name,Option1 Value,Variant SKU,Variant Grams,Variant Inventory Tracker,Variant Inventory Qty,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Compare At Price,Variant Requires Shipping,Variant Taxable,Cost per item,Status
+vanilla-bourbon-soy-candle-8oz,Vanilla Bourbon Soy Candle 8oz,,Ember & Oak,,Home fragrance,,true,Title,Default Title,CAN-8-VAN,450,shopify,95,deny,manual,24.00,,true,true,7.10,active
+cedar-smoke-soy-candle-8oz,Cedar Smoke Soy Candle 8oz,,Ember & Oak,,Home fragrance,,true,Title,Default Title,CAN-8-CED,450,shopify,260,deny,manual,24.00,,true,true,7.30,active
+amber-fig-soy-candle-12oz,Amber Fig Soy Candle 12oz,,Ember & Oak,,Home fragrance,,true,Title,Default Title,CAN-12-AMB,450,shopify,180,deny,manual,34.00,,true,true,10.20,active
+linen-sea-salt-soy-candle-8oz,Linen Sea Salt Soy Candle 8oz,,Ember & Oak,,Home fragrance,,true,Title,Default Title,CAN-8-SEA,450,shopify,140,deny,manual,24.00,,true,true,7.10,active
+amber-fig-reed-diffuser,Amber Fig Reed Diffuser,,Ember & Oak,,Home fragrance,,true,Title,Default Title,DIF-12,450,shopify,70,deny,manual,28.00,,true,true,9.40,active
+discovery-set-(4-minis),Discovery Set (4 minis),,Ember & Oak,,Home fragrance,,true,Title,Default Title,SET-DISC,450,shopify,90,deny,manual,36.00,,true,true,14.90,active
+gift-set-of-three,Gift Set of Three,,Ember & Oak,,Home fragrance,,true,Title,Default Title,GFT-03,450,shopify,60,deny,manual,59.00,,true,true,21.50,active
+ceramic-candle-warmer,Ceramic Candle Warmer,,Ember & Oak,,Home fragrance,,true,Title,Default Title,ACC-WARM,450,shopify,310,deny,manual,42.00,,true,true,19.00,active
+wick-trimmer,Wick Trimmer,,Ember & Oak,,Home fragrance,,true,Title,Default Title,ACC-TRIM,450,shopify,45,deny,manual,12.00,,true,true,3.10,active
+long-matches-box,Long Matches Box,,Ember & Oak,,Home fragrance,,true,Title,Default Title,ACC-MATCH,450,shopify,400,deny,manual,6.00,,true,true,1.40,active
